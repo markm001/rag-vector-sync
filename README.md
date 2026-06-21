@@ -191,14 +191,14 @@ Prompting and LLM interaction should be implemented by the consuming application
 Example:
 
 ```python
-from loader.config_loader import load
-from services.vector_store_manager import VectorStoreManager
+from loader.config_loader import ConfigLoader
+from services.vector_store_manager_initialiser import VectorStoreManagerInitialiser
 
-config = load("path/to/config.json")
+configuration = ConfigLoader.load("path/to/config.json")
 
-manager = VectorStoreManager(config)
+manager = VectorStoreManagerInitialiser.create(configuration)
 
-vectorstore = manager.load()
+manager.load()
 ```
 
 Retrieve relevant documents in your application:
