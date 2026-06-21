@@ -1,0 +1,9 @@
+{
+  "database_directory": "db",
+  "knowledge_directory": "F:\\Work_Projects\\Langchain_Ollama_Demo\\knowledge",
+  "metadata_file": "metadata.json",
+  "chunk_size": 100,
+  "chunk_overlap": 0,
+  "model": "nomic-embed-text",
+  "temperature": 0.0
+}
